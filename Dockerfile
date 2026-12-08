@@ -1,4 +1,4 @@
-FROM node:26.13-alpine AS browser-build
+FROM node:26.14-alpine AS browser-build
 
 WORKDIR /src
 COPY package.json package-lock.json tsconfig.json vite.config.ts ./
